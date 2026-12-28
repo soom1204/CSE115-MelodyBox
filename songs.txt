@@ -1,0 +1,273 @@
+8|Sunflower|Post Malone|Spider-Man Into the Spider-Verse|Hip-Hop|158|2018|0|3.5
+25|HUMBLE.|Kendrick Lamar|DAMN.|Hip-Hop|177|2017|10|4.0
+7|Numb|Linkin Park|Meteora|Rock|187|2003|8|4.5
+14|Bad Guy|Billie Eilish|When We All Fall Asleep, Where Do We Go?|Pop|194|2019|9|3.5
+26|God's Plan|Drake|Scorpion|Hip-Hop|198|2018|12|4.0
+32|Dynamite|BTS|BE|K-Pop|199|2020|15|4.0
+1|Blinding Lights|The Weeknd|After Hours|Pop|200|2019|12|4.5
+13|Levitating|Dua Lipa|Future Nostalgia|Pop|203|2020|11|4.0
+3|Believer|Imagine Dragons|Evolve|Rock|204|2017|4|4.0
+28|No Scrubs|TLC|FanMail|R&B|214|1999|2|3.5
+23|In the End|Linkin Park|Hybrid Theory|Rock|216|2000|13|4.5
+33|Gangnam Style|PSY|Psy 6 (Six Rules), Part 1|K-Pop|219|2012|3|3.0
+11|Rolling in the Deep|Adele|21|Pop|228|2010|6|4.5
+34|Despacito|Luis Fonsi|Vida|Latin|228|2017|9|4.0
+2|Shape of You|Ed Sheeran|Divide|Pop|234|2017|7|4.0
+22|Viva la Vida|Coldplay|Viva la Vida or Death and All His Friends|Rock|242|2008|9|4.5
+30|Titanium|David Guetta|Nothing but the Beat|Electronic|245|2011|6|4.0
+29|Wake Me Up|Avicii|True|Electronic|247|2013|11|4.5
+9|Counting Stars|OneRepublic|Native|Pop|257|2013|5|4.0
+20|Wonderwall|Oasis|(What's the Story) Morning Glory?|Rock|258|1995|5|4.0
+10|Uptown Funk|Mark Ronson|Uptown Special|Funk|270|2014|10|4.5
+12|Thinking Out Loud|Ed Sheeran|x|Pop|281|2014|4|4.0
+6|Someone Like You|Adele|21|Pop|285|2011|4|4.0
+15|Billie Jean|Michael Jackson|Thriller|Pop|294|1982|14|5.0
+16|Smells Like Teen Spirit|Nirvana|Nevermind|Rock|301|1991|7|4.5
+27|Sicko Mode|Travis Scott|Astroworld|Hip-Hop|312|2018|7|4.0
+5|Lose Yourself|Eminem|8 Mile|Hip-Hop|326|2002|6|4.5
+4|Bohemian Rhapsody|Queen|A Night at the Opera|Rock|354|1975|9|5.0
+19|Sweet Child O' Mine|Guns N' Roses|Appetite for Destruction|Rock|356|1987|6|4.5
+31|Get Lucky|Daft Punk|Random Access Memories|Electronic|369|2013|8|4.5
+18|Hotel California|Eagles|Hotel California|Rock|390|1976|8|5.0
+24|Stan|Eminem|The Marshall Mathers LP|Hip-Hop|404|2000|4|4.5
+21|Hey Jude|The Beatles|-|Rock|431|1968|2|4.5
+17|Stairway to Heaven|Led Zeppelin|Led Zeppelin IV|Rock|482|1971|3|5.0
+35|Dilhaara|OutStation & Saahel|You Are Now Heading: OutStation|Hindi Pop|149|2026|0|4.3
+36|Moonstruck|ENHYPEN|ROMANCE : UNTOLD|K-Pop|158|2024|0|4.1
+37|Adrenaline|ATEEZ|GOLDEN HOUR : Part.4|K-Pop|220|2026|0|4.0
+38|Ice on My Teeth|ATEEZ|GOLDEN HOUR : Part.2|K-Pop|183|2024|0|5.0
+39|HALAZIA|ATEEZ|Spin Off: From the Witness|K-Pop|197|2022|0|4.7
+40|BOUNCY (K-Hot Chilli Peppers)|ATEEZ|The World EP.2: Outlaw|K-Pop|187|2023|0|5.0
+41|NEON|A2O LITE|NEON|K-Pop|208|2026|0|5.0
+42|Drip|ATEEZ|GOLDEN HOUR : Part.6|K-Pop|181|2026|0|5.0
+43|Trivia: Seesaw|SUGA|Love Yourself: Answer|K-Pop|246|2018|0|4.6
+44|Gravity|EXO|Don't Mess Up My Tempo|K-Pop|235|2018|0|4.8
+45|Nemesis|Shin You Jin|Four Hands Two Sonatas OST|Classical|450|2026|0|5.0
+46|Bounce|Lee Jun Young|LAST DANCE|Hip-Hop|183|2025|0|4.9
+47|Freal Luv (feat. Chanyeol & Tinashe)|Far East Movement & Marshmello|Identity|Pop|190|2016|0|5.0
+48|UN Village|Baekhyun|City Lights|R&B|235|2019|0|5.0
+49|Pineapple Slice|Baekhyun|Hello, World|R&B|195|2024|0|4.1
+50|PARANOIA|HEARTSTEEL|PARANOIA|Pop|198|2023|0|4.0
+51|TANK|NMIXX|AD MARE|K-Pop|214|2022|0|4.0
+52|FaSHioN|CORTIS|COLOR OUTSIDE THE LINES|K-Pop|174|2025|0|5.0
+53|9 and Three Quarters (Run Away)|TOMORROW X TOGETHER|The Dream Chapter: Magic|Synth-Pop|211|2019|0|5.0
+54|Zero For Conduct|BASTARZ|Conduct Zero|K-Pop|197|2015|0|5.0
+55|REDRED|CORTIS|GREENGREEN|K-Pop|191|2026|0|5.0
+56|Black Swan|BTS|Map of the Soul: 7|K-Pop|198|2020|0|5.0
+57|Growl|EXO|XOXO (Repackage)|K-Pop|209|2013|0|5.0
+58|Loser (feat. YENA)|Jin|Echo|Pop-Punk|155|2025|0|4.7
+59|Baggy Jeans|NCT U|Golden Age|Hip-Hop|211|2023|0|4.0
+60|Agust D|Agust D|Agust D|Hip-Hop|234|2016|0|4.9
+61|Still With You|Jungkook|Still With You|Ballad|239|2020|0|4.8
+62|Danse Macabre, Op. 40|Saint-Saens|Neeme Jarvi conducts Saint-Saens|Classical|403|2012|0|0.0
+63|Fur Elise|Beethoven|Piano Book (Lang Lang)|Classical|206|2019|0|0.0
+64|Clair de Lune|Debussy|Piano Book (Lang Lang)|Classical|407|2019|0|0.0
+65|Prelude in C Major, BWV 846|J.S. Bach|Piano Book (Lang Lang)|Classical|139|2019|0|0.0
+66|Raindrop Prelude, Op. 28 No. 15|Chopin|Piano Book (Lang Lang)|Classical|394|2019|0|0.0
+67|All Too Well|Taylor Swift|Red|Country Music|613|2012|0|3.9
+68|Humble|Kendrick Lamar|DAMN|Pop, R&B|184|2017|0|4.3
+69|Life Goes On|BTS|BE|K-Pop|207|2020|0|0.0
+70|Fly to My Room|BTS|BE|K-Pop|222|2020|0|0.0
+71|Blue & Grey|BTS|BE|K-Pop|255|2020|0|0.0
+72|Skit|BTS|BE|K-Pop|180|2020|0|0.0
+73|Telepathy|BTS|BE|K-Pop|242|2020|0|0.0
+74|Dis-ease|BTS|BE|K-Pop|240|2020|0|0.0
+75|Stay|BTS|BE|K-Pop|205|2020|0|0.0
+76|Blue Frog (feat. G-Dragon)|PSY|Psy 6 (Six Rules), Part 1|K-Pop|207|2012|0|0.0
+77|Passionate Goodbye (feat. Sung Si-kyung)|PSY|Psy 6 (Six Rules), Part 1|K-Pop|208|2012|0|0.0
+78|Year of 77 (feat. Leessang & Kim Jin-pyo)|PSY|Psy 6 (Six Rules), Part 1|K-Pop|279|2012|0|0.0
+79|What Would Have Been? (feat. Lena Park)|PSY|Psy 6 (Six Rules), Part 1|K-Pop|243|2012|0|0.0
+80|Never Say Goodbye (feat. Yoon Do-hyun)|PSY|Psy 6 (Six Rules), Part 1|K-Pop|201|2012|0|0.0
+81|XO (Only If You Say Yes)|ENHYPEN|ROMANCE : UNTOLD|K-Pop|188|2024|0|0.0
+82|Your Eyes Only|ENHYPEN|ROMANCE : UNTOLD|K-Pop|140|2024|0|0.0
+83|Hundred Broken Hearts|ENHYPEN|ROMANCE : UNTOLD|K-Pop|201|2024|0|0.0
+84|Brought the Heat Back|ENHYPEN|ROMANCE : UNTOLD|K-Pop|176|2024|0|0.0
+85|Paranormal|ENHYPEN|ROMANCE : UNTOLD|K-Pop|155|2024|0|0.0
+86|Royalty|ENHYPEN|ROMANCE : UNTOLD|K-Pop|170|2024|0|0.0
+87|Highway 1009|ENHYPEN|ROMANCE : UNTOLD|K-Pop|175|2024|0|0.0
+88|Deep Dive|ATEEZ|GOLDEN HOUR : Part.2|K-Pop|179|2024|0|0.0
+89|Scene 1: Value|ATEEZ|GOLDEN HOUR : Part.2|K-Pop|61|2024|0|0.0
+90|Man on Fire|ATEEZ|GOLDEN HOUR : Part.2|K-Pop|195|2024|0|0.0
+91|Selfish Waltz|ATEEZ|GOLDEN HOUR : Part.2|K-Pop|203|2024|0|0.0
+92|Enough|ATEEZ|GOLDEN HOUR : Part.2|K-Pop|195|2024|0|0.0
+93|Ghost|ATEEZ|GOLDEN HOUR : Part.4|K-Pop|167|2026|0|0.0
+94|NASA|ATEEZ|GOLDEN HOUR : Part.4|K-Pop|190|2026|0|0.0
+95|On the Road|ATEEZ|GOLDEN HOUR : Part.4|K-Pop|203|2026|0|0.0
+96|Choose|ATEEZ|GOLDEN HOUR : Part.4|K-Pop|186|2026|0|0.0
+97|ANEMIA|ATEEZ|GOLDEN HOUR : Part.6|K-Pop|176|2026|0|0.0
+98|UP|ATEEZ|GOLDEN HOUR : Part.6|K-Pop|206|2026|0|0.0
+99|FAITH|ATEEZ|GOLDEN HOUR : Part.6|K-Pop|208|2026|0|0.0
+100|Hollow Victory|ATEEZ|GOLDEN HOUR : Part.6|K-Pop|195|2026|0|0.0
+101|WIN (June One Remix)|ATEEZ|Spin Off: From the Witness|K-Pop|209|2022|0|0.0
+102|I'm the One (Eden-ary Remix)|ATEEZ|Spin Off: From the Witness|K-Pop|194|2022|0|0.0
+103|Take Me Home (Idiotape Remix)|ATEEZ|Spin Off: From the Witness|K-Pop|214|2022|0|0.0
+104|Outro: Blue Bird|ATEEZ|Spin Off: From the Witness|K-Pop|126|2022|0|0.0
+105|This World|ATEEZ|The World EP.2: Outlaw|K-Pop|212|2023|0|0.0
+106|Dune|ATEEZ|The World EP.2: Outlaw|K-Pop|195|2023|0|0.0
+107|DJANGO|ATEEZ|The World EP.2: Outlaw|K-Pop|191|2023|0|0.0
+108|Wake Up|ATEEZ|The World EP.2: Outlaw|K-Pop|186|2023|0|0.0
+109|Outlaw|ATEEZ|The World EP.2: Outlaw|K-Pop|199|2023|0|0.0
+110|Euphoria|BTS|Love Yourself: Answer|K-Pop|229|2018|0|0.0
+111|Trivia: Just Dance|BTS|Love Yourself: Answer|K-Pop|225|2018|0|0.0
+112|Serendipity (Full Length Edition)|BTS|Love Yourself: Answer|K-Pop|277|2018|0|0.0
+113|DNA|BTS|Love Yourself: Answer|K-Pop|223|2018|0|0.0
+114|Dimple|BTS|Love Yourself: Answer|K-Pop|196|2018|0|0.0
+115|Trivia: Love|BTS|Love Yourself: Answer|K-Pop|226|2018|0|0.0
+116|Her|BTS|Love Yourself: Answer|K-Pop|229|2018|0|0.0
+117|Singularity|BTS|Love Yourself: Answer|K-Pop|197|2018|0|0.0
+118|Fake Love|BTS|Love Yourself: Answer|K-Pop|242|2018|0|0.0
+119|The Truth Untold (feat. Steve Aoki)|BTS|Love Yourself: Answer|K-Pop|242|2018|0|0.0
+120|Tear|BTS|Love Yourself: Answer|K-Pop|285|2018|0|0.0
+121|Epiphany|BTS|Love Yourself: Answer|K-Pop|240|2018|0|0.0
+122|I'm Fine|BTS|Love Yourself: Answer|K-Pop|240|2018|0|0.0
+123|Idol|BTS|Love Yourself: Answer|K-Pop|223|2018|0|0.0
+124|Answer: Love Myself|BTS|Love Yourself: Answer|K-Pop|251|2018|0|0.0
+125|Magic Shop|BTS|Love Yourself: Answer|K-Pop|276|2018|0|0.0
+126|Best of Me|BTS|Love Yourself: Answer|K-Pop|226|2018|0|0.0
+127|Airplane Pt. 2|BTS|Love Yourself: Answer|K-Pop|219|2018|0|0.0
+128|Go Go|BTS|Love Yourself: Answer|K-Pop|235|2018|0|0.0
+129|Anpanman|BTS|Love Yourself: Answer|K-Pop|234|2018|0|0.0
+130|Mic Drop|BTS|Love Yourself: Answer|K-Pop|237|2018|0|0.0
+131|DNA (Pedal 2 LA Mix)|BTS|Love Yourself: Answer|K-Pop|247|2018|0|0.0
+132|Fake Love (Rocking Vibe Mix)|BTS|Love Yourself: Answer|K-Pop|238|2018|0|0.0
+133|Mic Drop (Steve Aoki Remix) (Full Length Edition)|BTS|Love Yourself: Answer|K-Pop|308|2018|0|0.0
+134|Tempo|EXO|Don't Mess Up My Tempo|K-Pop|224|2018|0|0.0
+135|Sign|EXO|Don't Mess Up My Tempo|K-Pop|193|2018|0|0.0
+136|Ooh La La La|EXO|Don't Mess Up My Tempo|K-Pop|187|2018|0|0.0
+137|With You|EXO|Don't Mess Up My Tempo|K-Pop|188|2018|0|0.0
+138|24/7|EXO|Don't Mess Up My Tempo|K-Pop|243|2018|0|0.0
+139|Bad Dream|EXO|Don't Mess Up My Tempo|K-Pop|236|2018|0|0.0
+140|Damage|EXO|Don't Mess Up My Tempo|K-Pop|209|2018|0|0.0
+141|Smile on My Face|EXO|Don't Mess Up My Tempo|K-Pop|218|2018|0|0.0
+142|Oasis|EXO|Don't Mess Up My Tempo|K-Pop|194|2018|0|0.0
+143|O.O|NMIXX|AD MARE|K-Pop|172|2022|0|0.0
+144|GO!|CORTIS|COLOR OUTSIDE THE LINES|K-Pop|170|2025|0|0.0
+145|What You Want|CORTIS|COLOR OUTSIDE THE LINES|K-Pop|194|2025|0|0.0
+146|JoyRide|CORTIS|COLOR OUTSIDE THE LINES|K-Pop|157|2025|0|0.0
+147|Lullaby|CORTIS|COLOR OUTSIDE THE LINES|K-Pop|164|2025|0|0.0
+148|Charlie Chaplin|BASTARZ|Conduct Zero|K-Pop|218|2015|0|0.0
+149|Thief|BASTARZ|Conduct Zero|K-Pop|206|2015|0|0.0
+150|Nobody But You|BASTARZ|Conduct Zero|K-Pop|276|2015|0|0.0
+151|Sue Me (feat. Incredible)|BASTARZ|Conduct Zero|K-Pop|165|2015|0|0.0
+152|TNT|CORTIS|GREENGREEN|K-Pop|122|2026|0|0.0
+153|ACAI|CORTIS|GREENGREEN|K-Pop|173|2026|0|0.0
+154|YOUNGCREATORCREW|CORTIS|GREENGREEN|K-Pop|176|2026|0|0.0
+155|Wassup|CORTIS|GREENGREEN|K-Pop|184|2026|0|0.0
+156|Blue Lips|CORTIS|GREENGREEN|K-Pop|141|2026|0|0.0
+157|Intro: Persona|BTS|Map of the Soul: 7|K-Pop|174|2020|0|0.0
+158|Boy With Luv (feat. Halsey)|BTS|Map of the Soul: 7|K-Pop|229|2020|0|0.0
+159|Make It Right|BTS|Map of the Soul: 7|K-Pop|222|2020|0|0.0
+160|Jamais Vu|BTS|Map of the Soul: 7|K-Pop|226|2020|0|0.0
+161|Dionysus|BTS|Map of the Soul: 7|K-Pop|248|2020|0|0.0
+162|Interlude: Shadow|BTS|Map of the Soul: 7|K-Pop|260|2020|0|0.0
+163|Filter|BTS|Map of the Soul: 7|K-Pop|180|2020|0|0.0
+164|My Time|BTS|Map of the Soul: 7|K-Pop|234|2020|0|0.0
+165|Louder Than Bombs|BTS|Map of the Soul: 7|K-Pop|217|2020|0|0.0
+166|On|BTS|Map of the Soul: 7|K-Pop|246|2020|0|0.0
+167|Ugh!|BTS|Map of the Soul: 7|K-Pop|225|2020|0|0.0
+168|00:00 (Zero O'Clock)|BTS|Map of the Soul: 7|K-Pop|250|2020|0|0.0
+169|Inner Child|BTS|Map of the Soul: 7|K-Pop|233|2020|0|0.0
+170|Friends|BTS|Map of the Soul: 7|K-Pop|199|2020|0|0.0
+171|Moon|BTS|Map of the Soul: 7|K-Pop|209|2020|0|0.0
+172|Respect|BTS|Map of the Soul: 7|K-Pop|238|2020|0|0.0
+173|We Are Bulletproof: The Eternal|BTS|Map of the Soul: 7|K-Pop|262|2020|0|0.0
+174|Outro: Ego|BTS|Map of the Soul: 7|K-Pop|196|2020|0|0.0
+175|Wolf|EXO|XOXO (Repackage)|K-Pop|232|2013|0|0.0
+176|XOXO (Kisses & Hugs)|EXO|XOXO (Repackage)|K-Pop|188|2013|0|0.0
+177|Lucky|EXO|XOXO (Repackage)|K-Pop|205|2013|0|0.0
+178|Baby Don't Cry|EXO|XOXO (Repackage)|K-Pop|235|2013|0|0.0
+179|Black Pearl|EXO|XOXO (Repackage)|K-Pop|188|2013|0|0.0
+180|Don't Go|EXO|XOXO (Repackage)|K-Pop|216|2013|0|0.0
+181|Let Out the Beast|EXO|XOXO (Repackage)|K-Pop|207|2013|0|0.0
+182|3.6.5|EXO|XOXO (Repackage)|K-Pop|187|2013|0|0.0
+183|Heart Attack|EXO|XOXO (Repackage)|K-Pop|219|2013|0|0.0
+184|Peter Pan|EXO|XOXO (Repackage)|K-Pop|236|2013|0|0.0
+185|Baby|EXO|XOXO (Repackage)|K-Pop|240|2013|0|0.0
+186|My Lady|EXO|XOXO (Repackage)|K-Pop|213|2013|0|0.0
+187|Insomnia|Lee Jun Young|LAST DANCE|K-Pop|181|2025|0|0.0
+188|Mr. Clean (feat. REDDY)|Lee Jun Young|LAST DANCE|K-Pop|154|2025|0|0.0
+189|Why Are You Doing This to Me?|Lee Jun Young|LAST DANCE|K-Pop|255|2025|0|0.0
+190|Stay Up (feat. Beenzino)|Baekhyun|City Lights|R&B|207|2019|0|0.0
+191|Betcha|Baekhyun|City Lights|R&B|201|2019|0|0.0
+192|Ice Queen|Baekhyun|City Lights|R&B|215|2019|0|0.0
+193|Diamond|Baekhyun|City Lights|R&B|237|2019|0|0.0
+194|Psycho|Baekhyun|City Lights|R&B|205|2019|0|0.0
+195|Good Morning|Baekhyun|Hello, World|R&B|203|2024|0|0.0
+196|Rendez-Vous|Baekhyun|Hello, World|R&B|212|2024|0|0.0
+197|Cold Heart|Baekhyun|Hello, World|R&B|151|2024|0|0.0
+198|Woo|Baekhyun|Hello, World|R&B|192|2024|0|0.0
+199|Truth Be Told|Baekhyun|Hello, World|R&B|173|2024|0|0.0
+200|New Rules|TOMORROW X TOGETHER|The Dream Chapter: Magic|K-Pop|174|2019|0|0.0
+201|Roller Coaster|TOMORROW X TOGETHER|The Dream Chapter: Magic|K-Pop|214|2019|0|0.0
+202|Poppin' Star|TOMORROW X TOGETHER|The Dream Chapter: Magic|K-Pop|193|2019|0|0.0
+203|Can't We Just Leave the Monster Alive?|TOMORROW X TOGETHER|The Dream Chapter: Magic|K-Pop|230|2019|0|0.0
+204|Magic Island|TOMORROW X TOGETHER|The Dream Chapter: Magic|K-Pop|192|2019|0|0.0
+205|20cm|TOMORROW X TOGETHER|The Dream Chapter: Magic|K-Pop|217|2019|0|0.0
+206|Angel or Devil|TOMORROW X TOGETHER|The Dream Chapter: Magic|K-Pop|232|2019|0|0.0
+207|Don't Say You Love Me|Jin|Echo|K-Pop|180|2025|0|0.0
+208|Nothing Without Your Love|Jin|Echo|K-Pop|176|2025|0|0.0
+209|Rope It|Jin|Echo|K-Pop|165|2025|0|0.0
+210|With the Clouds|Jin|Echo|K-Pop|188|2025|0|0.0
+211|Background|Jin|Echo|K-Pop|175|2025|0|0.0
+212|To Me, Today|Jin|Echo|K-Pop|181|2025|0|0.0
+213|Call D|NCT U|Golden Age|K-Pop|216|2023|0|0.0
+214|Pado|NCT U|Golden Age|K-Pop|178|2023|0|0.0
+215|Interlude: Oasis|NCT U|Golden Age|K-Pop|127|2023|0|0.0
+216|The Bat|NCT U|Golden Age|K-Pop|170|2023|0|0.0
+217|Alley Oop|NCT U|Golden Age|K-Pop|218|2023|0|0.0
+218|That's Not Fair|NCT U|Golden Age|K-Pop|181|2023|0|0.0
+219|Kangaroo|NCT U|Golden Age|K-Pop|216|2023|0|0.0
+220|Not Your Fault|NCT U|Golden Age|K-Pop|201|2023|0|0.0
+221|Golden Age|NCT 2023|Golden Age|K-Pop|218|2023|0|0.0
+222|Intro: DT sugA (feat. DJ Friz)|Agust D|Agust D|Hip-Hop|64|2016|0|0.0
+223|Give It to Me|Agust D|Agust D|Hip-Hop|149|2016|0|0.0
+224|Skit|Agust D|Agust D|Hip-Hop|74|2016|0|0.0
+225|724148|Agust D|Agust D|Hip-Hop|185|2016|0|0.0
+226|140503 at Dawn|Agust D|Agust D|Hip-Hop|84|2016|0|0.0
+227|The Last|Agust D|Agust D|Hip-Hop|245|2016|0|0.0
+228|Tony Montana (feat. Yankie)|Agust D|Agust D|Hip-Hop|208|2016|0|0.0
+229|Interlude: Dream, Reality|Agust D|Agust D|Hip-Hop|92|2016|0|0.0
+230|So Far Away (feat. Suran)|Agust D|Agust D|Hip-Hop|358|2016|0|0.0
+231|Black Out|Chanyeol|Black Out|K-Pop|171|2024|0|0.0
+232|Hasta La Vista|Chanyeol|Black Out|K-Pop|196|2024|0|0.0
+233|Ease Up|Chanyeol|Black Out|K-Pop|170|2024|0|0.0
+234|Back Again|Chanyeol|Black Out|K-Pop|159|2024|0|0.0
+235|I'm on Your Side Too|Chanyeol|Black Out|K-Pop|175|2024|0|0.0
+236|Clover|Chanyeol|Black Out|K-Pop|178|2024|0|0.0
+237|Rose|D.O.|Empathy|K-Pop|153|2021|0|0.0
+238|I'm Gonna Love You (feat. Wonstein)|D.O.|Empathy|K-Pop|151|2021|0|0.0
+239|My Love|D.O.|Empathy|K-Pop|174|2021|0|0.0
+240|It's Love|D.O.|Empathy|K-Pop|237|2021|0|0.0
+241|Dad|D.O.|Empathy|K-Pop|174|2021|0|0.0
+242|I'm Fine|D.O.|Empathy|K-Pop|189|2021|0|0.0
+243|What a Life|EXO-SC|What a Life|Hip-Hop|203|2019|0|0.0
+244|Just Us 2 (feat. Gaeko)|EXO-SC|What a Life|Hip-Hop|198|2019|0|0.0
+245|Closer to You|EXO-SC|What a Life|Hip-Hop|187|2019|0|0.0
+246|Borderline|EXO-SC|What a Life|Hip-Hop|159|2019|0|0.0
+247|Roller Coaster|EXO-SC|What a Life|Hip-Hop|190|2019|0|0.0
+248|Daydreamin'|EXO-SC|What a Life|Hip-Hop|271|2019|0|0.0
+249|Waking Up the City|EXO-KASE|Waking Up the City|K-Pop|173|2026|0|0.0
+250|Up & Gone|EXO-KASE|Waking Up the City|K-Pop|174|2026|0|0.0
+251|Cream|EXO-KASE|Waking Up the City|K-Pop|160|2026|0|0.0
+252|1 of them ones|EXO-KASE|Waking Up the City|K-Pop|162|2026|0|0.0
+253|Dirty On Me|EXO-KASE|Waking Up the City|K-Pop|159|2026|0|0.0
+254|Everybody Move|EXO-KASE|Waking Up the City|K-Pop|161|2026|0|0.0
+255|Wonder|EXO-KASE|Waking Up the City|K-Pop|164|2026|0|0.0
+256|The Eve|EXO|The War|K-Pop|176|2017|0|0.0
+257|Ko Ko Bop|EXO|The War|K-Pop|190|2017|0|0.0
+258|What U Do?|EXO|The War|K-Pop|231|2017|0|0.0
+259|Forever|EXO|The War|K-Pop|231|2017|0|0.0
+260|Diamond|EXO|The War|K-Pop|211|2017|0|0.0
+261|Touch It|EXO|The War|K-Pop|210|2017|0|0.0
+262|Chill|EXO|The War|K-Pop|188|2017|0|0.0
+263|Walk on Memories|EXO|The War|K-Pop|232|2017|0|0.0
+264|Going Crazy|EXO|The War|K-Pop|226|2017|0|0.0
+265|Obsession|EXO|Obsession|K-Pop|203|2019|0|0.0
+266|Trouble|EXO|Obsession|K-Pop|197|2019|0|0.0
+267|Jekyll|EXO|Obsession|K-Pop|221|2019|2|0.0
+268|Groove|EXO|Obsession|K-Pop|208|2019|0|0.0
+269|Ya Ya Ya|EXO|Obsession|K-Pop|222|2019|0|0.0
+270|Baby You Are|EXO|Obsession|K-Pop|178|2019|0|0.0
+271|Non Stop|EXO|Obsession|K-Pop|204|2019|0|0.0
+272|Day After Day|EXO|Obsession|K-Pop|222|2019|0|0.0
+273|Butterfly Effect|EXO|Obsession|K-Pop|190|2019|0|0.0
